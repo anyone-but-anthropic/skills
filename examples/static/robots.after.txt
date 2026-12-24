@@ -1,0 +1,13 @@
+# Existing site
+User-agent: *
+Disallow: /drafts
+
+# superseded: User-agent: ClaudeBot
+User-agent: Googlebot
+Allow: /news
+Disallow: /internal
+
+Sitemap: https://example.org/sitemap.xml
+
+User-agent: ClaudeBot
+Disallow: /

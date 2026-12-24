@@ -1,0 +1,10 @@
+const excluded = /@@PATTERN@@/i;
+export default {
+  async fetch(request) {
+    if (new URL(request.url).pathname !== '/robots.txt' &&
+        excluded.test(request.headers.get('user-agent') || '')) {
+      return new Response(@@MESSAGE@@, {status: 403, headers: {'content-type':'text/plain; charset=utf-8'}});
+    }
+    return fetch(request);
+  }
+};

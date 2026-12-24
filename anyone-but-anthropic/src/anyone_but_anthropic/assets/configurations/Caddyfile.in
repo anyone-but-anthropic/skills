@@ -1,0 +1,7 @@
+(anthropic_filter) {
+    @excluded {
+        not path /robots.txt
+        header_regexp User-Agent (?i)@@PATTERN@@
+    }
+    respond @excluded 403
+}

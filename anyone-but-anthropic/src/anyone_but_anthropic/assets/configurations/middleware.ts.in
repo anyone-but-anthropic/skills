@@ -1,0 +1,8 @@
+import { NextResponse, type NextRequest } from 'next/server';
+export function middleware(request: NextRequest) {
+  if (request.nextUrl.pathname !== '/robots.txt' &&
+      /@@PATTERN@@/i.test(request.headers.get('user-agent') || '')) {
+    return new NextResponse(@@MESSAGE@@, {status: 403});
+  }
+  return NextResponse.next();
+}

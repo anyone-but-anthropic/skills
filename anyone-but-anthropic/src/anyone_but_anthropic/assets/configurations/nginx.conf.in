@@ -1,0 +1,10 @@
+# http context
+map $http_user_agent $aba_agent {
+    default 0;
+    "~*@@PATTERN@@" 1;
+}
+map $uri $aba_block {
+    /robots.txt 0;
+    default $aba_agent;
+}
+# Include nginx-server.conf inside the selected server block.

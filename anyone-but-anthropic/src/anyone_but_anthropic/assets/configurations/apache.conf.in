@@ -1,0 +1,5 @@
+# Requires mod_rewrite in the selected virtual host
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/robots\.txt$
+RewriteCond %{HTTP_USER_AGENT} "@@PATTERN@@" [NC]
+RewriteRule ^ - [F,L]

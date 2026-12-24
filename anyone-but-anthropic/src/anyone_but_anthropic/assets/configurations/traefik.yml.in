@@ -1,0 +1,13 @@
+# Traefik v3 dynamic file provider. Start deny.mjs on the same loopback interface.
+http:
+  routers:
+    aba-deny:
+      rule: "Host(`@@HOST@@`) && !Path(`/robots.txt`) && HeaderRegexp(`User-Agent`, `(?i)@@PATTERN@@`)"
+      priority: 10000
+      tls: {}
+      service: aba-deny
+  services:
+    aba-deny:
+      loadBalancer:
+        servers:
+          - url: "http://127.0.0.1:8743"

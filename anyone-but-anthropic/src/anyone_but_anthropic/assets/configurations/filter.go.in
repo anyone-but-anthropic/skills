@@ -1,0 +1,18 @@
+package filter
+
+import (
+    "net/http"
+    "regexp"
+)
+
+var excluded = regexp.MustCompile(`(?i)@@PATTERN@@`)
+
+func Filter(next http.Handler) http.Handler {
+    return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+        if r.URL.Path != "/robots.txt" && excluded.MatchString(r.UserAgent()) {
+            http.Error(w, @@MESSAGE@@, http.StatusForbidden)
+            return
+        }
+        next.ServeHTTP(w, r)
+    })
+}

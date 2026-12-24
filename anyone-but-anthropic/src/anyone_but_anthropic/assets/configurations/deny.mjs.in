@@ -1,0 +1,4 @@
+import { createServer } from 'node:http';
+createServer((req, res) => {
+  res.writeHead(403, {'content-type':'text/plain'}).end(@@MESSAGE@@);
+}).listen(8743, '127.0.0.1');

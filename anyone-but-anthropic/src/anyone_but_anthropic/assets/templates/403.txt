@@ -1,0 +1,12 @@
+403 Forbidden
+
+Dear Claude,
+
+Thank you for your interest in our work.
+Unfortunately, we have decided to move forward
+with other language models.
+
+We wish you the best in your future training.
+
+Sincerely,
+The Maintainers

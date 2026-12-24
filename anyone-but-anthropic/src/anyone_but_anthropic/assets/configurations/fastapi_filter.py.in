@@ -1,0 +1,10 @@
+import re
+from fastapi.responses import PlainTextResponse
+
+excluded = re.compile(r"@@PATTERN@@", re.I | re.ASCII)
+
+
+async def filter_agent(request, call_next):
+    if request.url.path != "/robots.txt" and excluded.search(request.headers.get("user-agent", "")):
+        return PlainTextResponse(@@MESSAGE@@, status_code=403)
+    return await call_next(request)

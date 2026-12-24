@@ -1,0 +1,12 @@
+import re
+from django.http import HttpResponseForbidden
+
+excluded = re.compile(r"@@PATTERN@@", re.I | re.ASCII)
+
+
+def filter_agent(get_response):
+    def middleware(request):
+        if request.path != "/robots.txt" and excluded.search(request.headers.get("user-agent", "")):
+            return HttpResponseForbidden(@@MESSAGE@@, content_type="text/plain")
+        return get_response(request)
+    return middleware

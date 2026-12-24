@@ -1,0 +1,6 @@
+export default function filter(req, res, next) {
+  if (req.path !== '/robots.txt' && /@@PATTERN@@/i.test(req.get('user-agent') || '')) {
+    return res.status(403).type('text/plain').send(@@MESSAGE@@);
+  }
+  return next();
+}

@@ -1,0 +1,4 @@
+# frontend in HTTP mode
+acl aba_policy path -m str /robots.txt
+acl aba_agent req.hdr(User-Agent) -m reg -i @@PATTERN@@
+http-request deny deny_status 403 if aba_agent !aba_policy
