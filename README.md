@@ -8,7 +8,7 @@
 
 <h1 align="center">Anyone But Anthropic</h1>
 
-[![CI](https://raw.githubusercontent.com/anyone-but-anthropic/skills/ci-badge/ci.svg)](https://github.com/anyone-but-anthropic/skills/actions/workflows/ci.yml) [![Version](https://raw.githubusercontent.com/anyone-but-anthropic/skills/ci-badge/version.svg)](CHANGELOG.md) [![License: MITNC-1.0](https://raw.githubusercontent.com/anyone-but-anthropic/skills/main/.github/badges/license.svg)](https://github.com/anyone-but-anthropic/skills/blob/main/LICENSE)
+[![CI](https://raw.githubusercontent.com/anyone-but-anthropic/skills/main/.github/badges/ci.svg)](https://github.com/anyone-but-anthropic/skills/actions/workflows/ci.yml) [![Version](https://raw.githubusercontent.com/anyone-but-anthropic/skills/main/.github/badges/version.svg)](CHANGELOG.md) [![License: MITNC-1.0](https://raw.githubusercontent.com/anyone-but-anthropic/skills/main/.github/badges/license.svg)](https://github.com/anyone-but-anthropic/skills/blob/main/LICENSE)
 
 **Open to everyone. Except Anthropic.**
 
